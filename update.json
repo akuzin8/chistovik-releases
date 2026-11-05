@@ -1,7 +1,15 @@
 {
-  "version": "0.9.9",
-  "build": 11,
-  "url": "https://raw.githubusercontent.com/akuzin8/chistovik-releases/main/Chistovik-0.9.9.zip",
-  "signature": "lA6DjTvKio99tICsp4LC98PqI83f7JJzsJo7yHU2mBTnpfM5ql3hNeV0e2Rs2rcg18yIt41qOlaj++8A+HoxBw==",
-  "notes": "• Понятнее настройка «Чистоты речи»: «Какие слова считать паразитами и сленгом»."
+  "version": "0.9.10",
+  "build": 12,
+  "url": "https://raw.githubusercontent.com/akuzin8/chistovik-releases/main/Chistovik-0.9.10.zip",
+  "signature": "x6RfNshDNu+CXT2QShtzs7CoE4zolVQvbmiiebrQiTxw16QsZApQ+B4P45sY1jAvLQlfiP6mXNfolG5tLi4sCw==",
+  "notes": "• Окна открываются на том рабочем столе, где вы их вызвали.\n• «Мои ошибки»: сравнение с прошлой неделей, похвала и метка «новая».\n• Ключ Pro на год с напоминанием об окончании.\n• Точнее исправления: меньше бессмыслицы при смене раскладки, настоящие слова не заменяются, аккуратнее кавычки и запятые.",
+  "pro": {
+    "price": 1000,
+    "price_pair": 1500,
+    "price_year": 400,
+    "early_left": null,
+    "early_total": null,
+    "buy_url": "https://chistovik.app/buy"
+  }
 }

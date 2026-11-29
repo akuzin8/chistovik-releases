@@ -1,9 +1,9 @@
 {
-  "version": "0.9.10",
-  "build": 12,
-  "url": "https://raw.githubusercontent.com/akuzin8/chistovik-releases/main/Chistovik-0.9.10.zip",
-  "signature": "x6RfNshDNu+CXT2QShtzs7CoE4zolVQvbmiiebrQiTxw16QsZApQ+B4P45sY1jAvLQlfiP6mXNfolG5tLi4sCw==",
-  "notes": "• Окна открываются на том рабочем столе, где вы их вызвали.\n• «Мои ошибки»: сравнение с прошлой неделей, похвала и метка «новая».\n• Ключ Pro на год с напоминанием об окончании.\n• Точнее исправления: меньше бессмыслицы при смене раскладки, настоящие слова не заменяются, аккуратнее кавычки и запятые.",
+  "version": "0.9.11",
+  "build": 13,
+  "url": "https://raw.githubusercontent.com/akuzin8/chistovik-releases/main/Chistovik-0.9.11.zip",
+  "signature": "bjaf9uTyqzf6DwZJLYUfrkeKQP16I20CJTznCHza7+V4jRwBwah6pqrfZ9fzKdwDXJgI0n/n66qo2GzLtji+CA==",
+  "notes": "• Чистовик сохраняет британские и американские написания, например colour и color.\n• «Не исправлять» действует и на автозамену сокращений.\n• Точнее исправляются пропущенные пробелы, запятые, заглавные буквы и некоторые опечатки в прилагательных.\n• В окне «Ваш прогресс» на графике появились точки, числа и даты.\n• Из истории исправлений можно подготовить письмо с выбранными записями в приложенном файле.",
   "pro": {
     "price": 1000,
     "price_pair": 1500,
